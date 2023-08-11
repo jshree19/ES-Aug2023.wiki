@@ -1,6 +1,6 @@
 
 
-**Lab-1 Questions: {11-08-2023}**
+** Lab-1 Questions **
 
 {Questions on integers, integer arrays, character, and character arrays}
 
